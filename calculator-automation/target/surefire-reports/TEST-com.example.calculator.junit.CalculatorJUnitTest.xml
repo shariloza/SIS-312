@@ -1,103 +1,102 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.example.calculator.junit.CalculatorJUnitTest" time="0.235" tests="8" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.example.calculator.junit.CalculatorJUnitTest" time="0.379" tests="8" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="21"/>
     <property name="sun.cpu.isalist" value="amd64"/>
     <property name="sun.jnu.encoding" value="Cp1252"/>
-    <property name="java.class.path" value="C:\GESTION\calculator-automation\target\test-classes;C:\GESTION\calculator-automation\target\classes;C:\Users\Usuario\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.2\junit-jupiter-5.10.2.jar;C:\Users\Usuario\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\Usuario\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Usuario\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\Usuario\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Usuario\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;C:\Users\Usuario\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\Usuario\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;C:\Users\Usuario\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\Usuario\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\Usuario\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\Usuario\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;"/>
-    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="java.class.path" value="D:\Catolica\SEMESTRE 1-2026\GESTION DE CALIDAD\Gestion\calculator-automation\target\test-classes;D:\Catolica\SEMESTRE 1-2026\GESTION DE CALIDAD\Gestion\calculator-automation\target\classes;C:\Users\Loza\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.2\junit-jupiter-5.10.2.jar;C:\Users\Loza\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\Loza\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Loza\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\Loza\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Loza\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;C:\Users\Loza\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\Loza\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;C:\Users\Loza\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\Loza\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\Loza\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\Loza\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;"/>
+    <property name="java.vm.vendor" value="Microsoft"/>
     <property name="sun.arch.data.model" value="64"/>
     <property name="user.variant" value=""/>
-    <property name="java.vendor.url" value="https://adoptium.net/"/>
-    <property name="user.timezone" value="America/Caracas"/>
+    <property name="java.vendor.url" value="https://www.microsoft.com"/>
+    <property name="user.timezone" value="America/La_Paz"/>
     <property name="os.name" value="Windows 11"/>
     <property name="java.vm.specification.version" value="21"/>
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="BO"/>
-    <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.7.6-hotspot\bin"/>
-    <property name="sun.java.command" value="C:\Users\Usuario\AppData\Local\Temp\surefire15743797745332361406\surefirebooter-20260512202726238_3.jar C:\Users\Usuario\AppData\Local\Temp\surefire15743797745332361406 2026-05-12T20-27-26_092-jvmRun1 surefire-20260512202726238_1tmp surefire_0-20260512202726238_2tmp"/>
+    <property name="sun.boot.library.path" value="C:\Users\Loza\.jdk\jdk-21.0.8\bin"/>
+    <property name="sun.java.command" value="C:\Users\Loza\AppData\Local\Temp\surefire14014627094306766342\surefirebooter-20260512205003188_3.jar C:\Users\Loza\AppData\Local\Temp\surefire14014627094306766342 2026-05-12T20-50-02_679-jvmRun1 surefire-20260512205003188_1tmp surefire_0-20260512205003188_2tmp"/>
     <property name="jdk.debug" value="release"/>
-    <property name="test" value="CalculatorJUnitTest"/>
-    <property name="surefire.test.class.path" value="C:\GESTION\calculator-automation\target\test-classes;C:\GESTION\calculator-automation\target\classes;C:\Users\Usuario\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.2\junit-jupiter-5.10.2.jar;C:\Users\Usuario\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\Usuario\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Usuario\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\Usuario\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Usuario\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;C:\Users\Usuario\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\Usuario\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;C:\Users\Usuario\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\Usuario\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\Usuario\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\Usuario\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;"/>
+    <property name="surefire.test.class.path" value="D:\Catolica\SEMESTRE 1-2026\GESTION DE CALIDAD\Gestion\calculator-automation\target\test-classes;D:\Catolica\SEMESTRE 1-2026\GESTION DE CALIDAD\Gestion\calculator-automation\target\classes;C:\Users\Loza\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.2\junit-jupiter-5.10.2.jar;C:\Users\Loza\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\Loza\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Loza\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\Loza\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Loza\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;C:\Users\Loza\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\Loza\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;C:\Users\Loza\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\Loza\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\Loza\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\Loza\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
-    <property name="user.home" value="C:\Users\Usuario"/>
+    <property name="user.home" value="C:\Users\Loza"/>
     <property name="user.language" value="es"/>
     <property name="java.specification.vendor" value="Oracle Corporation"/>
-    <property name="java.version.date" value="2025-04-15"/>
-    <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.7.6-hotspot"/>
+    <property name="java.version.date" value="2025-07-15"/>
+    <property name="java.home" value="C:\Users\Loza\.jdk\jdk-21.0.8"/>
     <property name="file.separator" value="\"/>
-    <property name="basedir" value="C:\GESTION\calculator-automation"/>
-    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="basedir" value="D:\Catolica\SEMESTRE 1-2026\GESTION DE CALIDAD\Gestion\calculator-automation"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\Usuario\AppData\Local\Temp\surefire15743797745332361406\surefirebooter-20260512202726238_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\Loza\AppData\Local\Temp\surefire14014627094306766342\surefirebooter-20260512205003188_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
-    <property name="java.runtime.version" value="21.0.7+6-LTS"/>
-    <property name="user.name" value="Usuario"/>
+    <property name="java.runtime.version" value="21.0.8+9-LTS"/>
+    <property name="user.name" value="Loza"/>
     <property name="stdout.encoding" value="Cp1252"/>
     <property name="path.separator" value=";"/>
     <property name="os.version" value="10.0"/>
     <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
     <property name="file.encoding" value="UTF-8"/>
     <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
-    <property name="java.vendor.version" value="Temurin-21.0.7+6"/>
-    <property name="localRepository" value="C:\Users\Usuario\.m2\repository"/>
-    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
-    <property name="java.io.tmpdir" value="C:\Users\Usuario\AppData\Local\Temp\"/>
-    <property name="java.version" value="21.0.7"/>
-    <property name="user.dir" value="C:\GESTION\calculator-automation"/>
+    <property name="java.vendor.version" value="Microsoft-11933218"/>
+    <property name="localRepository" value="C:\Users\Loza\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/microsoft/openjdk/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\Loza\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.8"/>
+    <property name="user.dir" value="D:\Catolica\SEMESTRE 1-2026\GESTION DE CALIDAD\Gestion\calculator-automation"/>
     <property name="os.arch" value="amd64"/>
     <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
     <property name="sun.os.patch.level" value=""/>
     <property name="native.encoding" value="Cp1252"/>
-    <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.7.6-hotspot\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Python314\Scripts\;C:\Python314\;C:\Program Files\Eclipse Adoptium\jdk-21.0.7.6-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot\bin;C:\Program Files\Rockwell Software\RSCommon;C:\Program Files\Common Files\Oracle\Java\javapath;C:\oraclexe\app\oracle\product\11.2.0\server\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\VSCodium\bin;C:\Program Files (x86)\IBM\SPSS\Statistics\25\JRE\bin;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;C:\ProgramData\chocolatey\bin;C:\xampp\php;C:\composer;C:\Program Files (x86)\Go\bin;C:\flutter\bin;C:\Program Files\PuTTY\;C:\ProgramData\nvm;C:\nvm4w\nodejs;C:\Program Files\abc;C:\Program Files\nodejs;C:\winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r2\mingw64\bin;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\Mosquitto;C:\Users\Usuario\Downloads\ffuf_2.1.0_windows_amd64\ffuf.exe;C:\Users\Usuario\AppData\Local\Programs\Python\Python311\Scripts\;C:\Users\Usuario\AppData\Local\Programs\Python\Python311\;C:\Program Files\nodejs;C:\Users\Usuario\miniconda3;C:\winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r2\mingw64\bin;C:\Users\Usuario\miniconda3\Library\usr\bin;C:\Users\Usuario\miniconda3\Library\bin;C:\Users\Usuario\miniconda3\Scripts;C:\Users\Usuario\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\Usuario\AppData\Local\Programs\Python\Python313\;C:\Program Files\Rockwell Software\RSCommon;C:\Program Files\Common Files\Oracle\Java\javapath;C:\oraclexe\app\oracle\product\11.2.0\server\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\VSCodium\bin;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files (x86)\IBM\SPSS\Statistics\25\JRE\bin;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;C:\ProgramData\ComposerSetup\bin;C:\php;C:\Users\Usuario\.config\herd-lite\bin;C:\Users\Usuario\AppData\Local\Programs\Python\Launcher\;C:\Users\Usuario\AppData\Local\Microsoft\WindowsApps;C:\Users\Usuario\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Usuario\.dotnet\tools;C:\Users\Usuario\AppData\Roaming\Composer\vendor\bin;C:\Users\Usuario\go\bin;C:\tools\dart-sdk\bin;C:\Users\Usuario\AppData\Local\Pub\Cache\bin;C:\Users\Usuario\AppData\Local\Android\Sdk\platform-tools;C:\Users\Usuario\AppData\Local\Android\Sdk\emulator;C:\Users\Usuario\AppData\Local\Android\Sdk\tools;C:\Users\Usuario\AppData\Local\Android\Sdk\tools\bin;C:\ProgramData\nvm;C:\nvm4w\nodejs;C:\Users\Usuario\AppData\Local\Programs\Antigravity\bin;C:\Program Files\Mosquitto;C:\Users\Usuario\Downloads\ffuf_2.1.0_windows_amd64\ffuf.exe;c:\Users\Usuario\.antigravity\extensions\vscjava.vscode-java-debug-0.59.0-universal\bundled\scripts\noConfigScripts;."/>
+    <property name="java.library.path" value="C:\Users\Loza\.jdk\jdk-21.0.8\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Java\jdk-23\bin;C:\Program Files\Rockwell Software\RSCommon;D:\Catolica\SEMESTRE 2-2024\TECNOLOGIA WEB\php-8.3.10-Win32-vs16-x64;C:\app\oracle\product\11.2.0\server\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files (x86)\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\Microsoft SQL Server\150\DTS\Binn\;C:\Program Files\VSCodium\bin;C:\Program Files\dotnet\;D:\php-8.3.10-Win32-vs16-x64;C:\Users\Loza\Downloads\jdk-23_windows-x64_bin.exe;C:\Program Files\Git\cmd;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\nodejs\;C:\Users\Loza\.jdk\jdk-21.0.8\bin;C:\Users\Loza\.maven\maven-3.9.15\bin;C:\Users\Loza\miniconda3;C:\Users\Loza\miniconda3\Library\mingw-w64\bin;C:\Users\Loza\miniconda3\Library\usr\bin;C:\Users\Loza\miniconda3\Library\bin;C:\Users\Loza\miniconda3\Scripts;C:\Users\Loza\.config\herd-lite\bin;C:\Users\Loza\AppData\Local\Programs\Python\Python310\Scripts\;C:\Users\Loza\AppData\Local\Programs\Python\Python310\;C:\Users\Loza\AppData\Local\Programs\Python\Python311\Scripts\;C:\Users\Loza\AppData\Local\Programs\Python\Python311\;C:\Users\Loza\AppData\Local\Microsoft\WindowsApps;C:\Program Files\JetBrains\PyCharm Community Edition 2022.2.2\bin;C:\Users\Loza\AppData\Local\Programs\Microsoft VS Code\bin;D:\Catolica\SEMESTRE 2-2024\TECNOLOGIA WEB\php-8.3.10-Win32-vs16-x64;C:\Users\Loza\.dotnet\tools;C:\Users\Loza\AppData\Local\Microsoft\WindowsApps;C:\Users\Loza\AppData\Local\Programs\Antigravity\bin;C:\Users\Loza\AppData\Roaming\npm;c:\Users\Loza\.antigravity\extensions\vscjava.vscode-java-debug-0.59.0-universal\bundled\scripts\noConfigScripts;."/>
     <property name="java.vm.info" value="mixed mode, sharing"/>
     <property name="stderr.encoding" value="Cp1252"/>
-    <property name="java.vendor" value="Eclipse Adoptium"/>
-    <property name="java.vm.version" value="21.0.7+6-LTS"/>
+    <property name="java.vendor" value="Microsoft"/>
+    <property name="java.vm.version" value="21.0.8+9-LTS"/>
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="65.0"/>
   </properties>
-  <testcase name="testDivideByZero" classname="com.example.calculator.junit.CalculatorJUnitTest" time="0.031">
-    <system-out><![CDATA[Iniciando prueba - Alberto Mamani
-Finalizando prueba - Alberto Mamani
+  <testcase name="testDivideByZero" classname="com.example.calculator.junit.CalculatorJUnitTest" time="0.073">
+    <system-out><![CDATA[Iniciando prueba - Shari Loza
+Finalizando prueba - Shari Loza
 ]]></system-out>
   </testcase>
-  <testcase name="testAddParameterized(int, int, int)[1]" classname="com.example.calculator.junit.CalculatorJUnitTest" time="0.056">
-    <system-out><![CDATA[Iniciando prueba - Alberto Mamani
-Finalizando prueba - Alberto Mamani
+  <testcase name="testAddParameterized(int, int, int)[1]" classname="com.example.calculator.junit.CalculatorJUnitTest" time="0.074">
+    <system-out><![CDATA[Iniciando prueba - Shari Loza
+Finalizando prueba - Shari Loza
 ]]></system-out>
   </testcase>
-  <testcase name="testAddParameterized(int, int, int)[2]" classname="com.example.calculator.junit.CalculatorJUnitTest" time="0.002">
-    <system-out><![CDATA[Iniciando prueba - Alberto Mamani
-Finalizando prueba - Alberto Mamani
+  <testcase name="testAddParameterized(int, int, int)[2]" classname="com.example.calculator.junit.CalculatorJUnitTest" time="0.003">
+    <system-out><![CDATA[Iniciando prueba - Shari Loza
+Finalizando prueba - Shari Loza
 ]]></system-out>
   </testcase>
-  <testcase name="testAddParameterized(int, int, int)[3]" classname="com.example.calculator.junit.CalculatorJUnitTest" time="0.004">
-    <system-out><![CDATA[Iniciando prueba - Alberto Mamani
-Finalizando prueba - Alberto Mamani
+  <testcase name="testAddParameterized(int, int, int)[3]" classname="com.example.calculator.junit.CalculatorJUnitTest" time="0.006">
+    <system-out><![CDATA[Iniciando prueba - Shari Loza
+Finalizando prueba - Shari Loza
 ]]></system-out>
   </testcase>
-  <testcase name="testAdd" classname="com.example.calculator.junit.CalculatorJUnitTest" time="0.001">
-    <system-out><![CDATA[Iniciando prueba - Alberto Mamani
-Finalizando prueba - Alberto Mamani
+  <testcase name="testAdd" classname="com.example.calculator.junit.CalculatorJUnitTest" time="0.003">
+    <system-out><![CDATA[Iniciando prueba - Shari Loza
+Finalizando prueba - Shari Loza
 ]]></system-out>
   </testcase>
-  <testcase name="testSubtract" classname="com.example.calculator.junit.CalculatorJUnitTest" time="0.001">
-    <system-out><![CDATA[Iniciando prueba - Alberto Mamani
-Finalizando prueba - Alberto Mamani
+  <testcase name="testSubtract" classname="com.example.calculator.junit.CalculatorJUnitTest" time="0.005">
+    <system-out><![CDATA[Iniciando prueba - Shari Loza
+Finalizando prueba - Shari Loza
 ]]></system-out>
   </testcase>
-  <testcase name="testDivide" classname="com.example.calculator.junit.CalculatorJUnitTest" time="0.002">
-    <system-out><![CDATA[Iniciando prueba - Alberto Mamani
-Finalizando prueba - Alberto Mamani
+  <testcase name="testDivide" classname="com.example.calculator.junit.CalculatorJUnitTest" time="0.004">
+    <system-out><![CDATA[Iniciando prueba - Shari Loza
+Finalizando prueba - Shari Loza
 ]]></system-out>
   </testcase>
-  <testcase name="testMultiply" classname="com.example.calculator.junit.CalculatorJUnitTest" time="0.001">
-    <system-out><![CDATA[Iniciando prueba - Alberto Mamani
-Finalizando prueba - Alberto Mamani
+  <testcase name="testMultiply" classname="com.example.calculator.junit.CalculatorJUnitTest" time="0.01">
+    <system-out><![CDATA[Iniciando prueba - Shari Loza
+Finalizando prueba - Shari Loza
 ]]></system-out>
   </testcase>
 </testsuite>

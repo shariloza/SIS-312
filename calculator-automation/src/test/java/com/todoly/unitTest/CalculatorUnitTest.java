@@ -9,7 +9,7 @@ public class CalculatorUnitTest {
 
     @BeforeAll
     public static void setup1() {
-        System.out.println("Unit test autor: Alberto Mamani");
+        System.out.println("Unit test autor: Shari Loza");
         System.out.println("");
     }
 

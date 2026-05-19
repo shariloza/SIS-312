@@ -14,12 +14,12 @@ public class CalculatorJUnitTest {
     @BeforeEach
     void setup() {
         calculator = new Calculator();
-        System.out.println("Iniciando prueba - Alberto Mamani");
+        System.out.println("Iniciando prueba - Shari Loza");
     }
 
     @AfterEach
     void teardown() {
-        System.out.println("Finalizando prueba - Alberto Mamani");
+        System.out.println("Finalizando prueba - Shari Loza");
     }
 
     @Test

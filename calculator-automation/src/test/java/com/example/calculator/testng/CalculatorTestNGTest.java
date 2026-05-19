@@ -13,13 +13,13 @@ public class CalculatorTestNGTest {
 
         calculator = new Calculator();
 
-        System.out.println("Iniciando método - Alberto Mamani");
+        System.out.println("Iniciando método - Shari Loza");
     }
 
     @AfterMethod
     public void teardown() {
 
-        System.out.println("Finalizando método - Alberto Mamani");
+        System.out.println("Finalizando método - Shari Loza");
     }
 
     @Test(description = "Validate addition")

@@ -15,19 +15,29 @@ public class UserTest extends BaseTest {
 
     static int userId;
 
-    static String email = "alberto" + System.currentTimeMillis() + "@mail.com";
+    static String email = "shari" + System.currentTimeMillis() + "@mail.com";
     static String password = "123456";
+
+    @BeforeEach
+    void setupTest() {
+        System.out.println("Iniciando prueba - Shari Loza");
+    }
+
+    @AfterEach
+    void teardownTest() {
+        System.out.println("Finalizando prueba - Shari Loza");
+    }
 
     @Test
     @Order(1)
     @Description("Create user")
-    @Owner("Alberto Mamani")
+    @Owner("Shari Loza")
     public void createUserTest() {
 
         String body = """
                 {
                     "Email": "%s",
-                    "FullName": "Alberto Mamani",
+                    "FullName": "Shari Loza",
                     "Password": "%s"
                 }
                 """.formatted(email, password);
@@ -40,7 +50,7 @@ public class UserTest extends BaseTest {
                         .post("/api/user.json")
                 .then()
                         .statusCode(200)
-                        .body("FullName", equalTo("Alberto Mamani"))
+                        .body("FullName", equalTo("Shari Loza"))
                         .extract().response();
 
         userId = response.jsonPath().getInt("Id");
@@ -73,7 +83,7 @@ public class UserTest extends BaseTest {
 
         String body = """
                 {
-                    "FullName": "Alberto Mamani Actualizado"
+                    "FullName": "Shari Loza Actualizado"
                 }
                 """;
 
@@ -89,7 +99,7 @@ public class UserTest extends BaseTest {
 
         .then()
                 .statusCode(200)
-                .body("FullName", equalTo("Alberto Mamani Actualizado"));
+                .body("FullName", equalTo("Shari Loza Actualizado"));
     }
 
     @Test
